@@ -265,6 +265,15 @@ namespace Rememory.Models
         }
 
 
+        private bool? _isOpenWithoutFocusEnabled;
+
+        [Settings(nameof(IsOpenWithoutFocusEnabled), DefaultValue = true)]
+        public bool IsOpenWithoutFocusEnabled
+        {
+            get => _isOpenWithoutFocusEnabled ??= GetSettingValue<bool>();
+            set => SetSettingsProperty(ref _isOpenWithoutFocusEnabled, value);
+        }
+
         private bool? _isFuzzySearchEnabled;
 
         [Settings(nameof(IsFuzzySearchEnabled), DefaultValue = false)]
