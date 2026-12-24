@@ -203,7 +203,7 @@
                     </VisualState.StateTriggers>
                     <VisualState.Setters>
                         <Setter Target="ClipsListViewControl.SelectionMode"
-                                Value="None" />
+                                Value="Single" />
                     </VisualState.Setters>
                 </VisualState>
 
